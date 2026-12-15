@@ -1,0 +1,6 @@
+BB-SIGNED-1
+base=1.0.6.0
+version=1.0.7.0
+channel=beta
+count=1
+payload-0001.bin|251|7680da495dd59d807181db099a26f6adf6d53b08b98f0bec1e6e7ed301da61fb|chars/Brent/Brent.def
