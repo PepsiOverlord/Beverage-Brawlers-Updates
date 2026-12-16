@@ -4,3 +4,4 @@ select-1.0.6.0.def -text
 bb-update.txt text eol=lf
 
 beta/** -text
+stable/** -text

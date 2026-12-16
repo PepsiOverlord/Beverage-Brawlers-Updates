@@ -1,0 +1,40 @@
+[Info]
+mugenversion = 1.1
+name = "Giant Eagle Parking Lot"
+displayname = "Giant Eagle Parking Lot"
+[Camera]
+startx = 0
+starty = 0
+boundleft = -150
+boundright = 150
+boundhigh = -22
+boundlow = 0
+verticalfollow = .2
+floortension = 40
+[PlayerInfo]
+p1startx = -70
+p1starty = 0
+p1facing = 1
+p2startx = 70
+p2starty = 0
+p2facing = -1
+leftbound = -1000
+rightbound = 1000
+[StageInfo]
+zoffset = 200
+localcoord = 320,240
+autoturn = 1
+resetBG = 1
+[Shadow]
+intensity = 100
+color = 0,0,0
+yscale = .25
+[BGDef]
+spr = giant_eagle_parking.sff
+[BG Giant Eagle]
+layerno = 0
+type = normal
+spriteno = 0,0
+start = -310,-22
+delta = 1,1
+mask = 0
